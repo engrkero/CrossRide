@@ -1,0 +1,6 @@
+{
+  "name": "CrossRide Fleet Platform",
+  "description": "Premium fleet-owned ride-sharing platform with real-time zero-trust telemetry, 3D vehicle canvas, CISO defense center, and synchronized multi-persona dispatch.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
